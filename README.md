@@ -17,6 +17,8 @@ S&P 500, daily, PCA residual arbitrage:
 | Gross return p.a. | 4.46 % | 0.54 % | 2.59 % |
 | Null control (gross Sharpe) | | 0.23 | -0.32 |
 
+![Sharpe ratio by period, equities and crypto](docs/figures/sa_sharpe.png)
+
 Turnover is 69 per year and the breakeven execution cost is 3.74 bp. Maximum gross drawdown is
 6.3 %. The book holds about 150 simultaneous positions across 434 names. Regressing daily P&L on
 10-year yield changes gives t = 1.30, so the returns are not a disguised duration bet.
@@ -97,6 +99,8 @@ removes the sign predictability that mean reversion depends on.
 The OU specification forces the expected return to be linear in the s-score. Binning 415,743
 observations shows it is not: the response peaks near |s| = 1.5 at 3 to 4.5 bp with t-statistics
 around 3, and flattens in the tails.
+
+![Mean next-day residual return by s-score bucket](docs/figures/signal_shape.png)
 
 An MLP trained walk-forward on the tradable target, alpha plus epsilon, reaches a mean daily
 information coefficient of +0.0081 (t = 5.0) against +0.0056 (t = 3.25) for the s-score. Gross
