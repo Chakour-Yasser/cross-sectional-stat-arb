@@ -16,7 +16,9 @@ regulatory regime (allowed return on an asset base), the same input costs. A sec
 non-negligible benefit: it reduces the number of tests from N(N-1)/2 over ~500 names (124,750) to
 ~465, hugely lightening the multiple-testing correction load (Phase 3).
 
-Why utilities specifically. - The clearest common factor in the entire US equity market (duration + regulation) → a non-zero
+Why utilities specifically.
+
+- The clearest common factor in the entire US equity market (duration + regulation) → a non-zero
   expected fraction of genuinely cointegrated pairs, which makes the "naive vs corrected
   selection" experiment informative rather than degenerate.
 - N = 31 → 465 pairs → under H0 at α = 5 %, **~23 spurious discoveries expected**. A concrete
@@ -33,11 +35,13 @@ Answer: partly true by construction, and measurable, the hedge ratio absorbs the
 exposure; the residual must no longer be explained by rates. To be checked explicitly (Phase 7:
 regress P&L on 10-year yield changes).
 
-Alternatives ruled out, and why. | Alternative | Reason for rejection |
+Alternatives ruled out, and why.
+
+| Alternative | Reason for rejection |
 |---|---|
 | Regional banks (KRE) | Richer multiple testing (~4,000 pairs) and spectacular survivorship (SVB/SBNY/FRC to zero), but delisted prices are not obtainable for free → data plumbing would have eaten the methodology budget. |
 | Energy E&P (XOP) | The 2023-24 M&A wave truncates many series; heterogeneous leverage makes cointegration fragile. |
-| Semiconductors | Too trending; a real risk of finding no cointegrated pair at all, which would empty V2 of content. |
+| Semiconductors | Too trending; a real risk of finding no cointegrated pair at all, which would leave the study without content. |
 
 ## 2. Period: 2014-01-01 → 2026-06-30
 

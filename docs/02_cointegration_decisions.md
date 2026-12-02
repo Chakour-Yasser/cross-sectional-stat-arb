@@ -31,8 +31,8 @@ test. The expected-false-positive figure quoted in Phase 1 (~23) was right for
 `coint` but the screen it was compared against had been run with `adfuller`,
 which made the comparison meaningless.
 
-Every Phase 2 function uses `coint`. The Phase 1 notebooks are left as written
-(they are a record of what was done) but the README flags the correction.
+Every Phase 2 function uses `coint`. The Phase 1 screen is kept as a record of what was
+done, and the correction is stated here.
 
 ---
 
@@ -50,7 +50,9 @@ all noise to the left-hand variable. Consequently
 (verified as a unit test), so the two directions disagree by exactly the factor
 R². The noisier the relation, the larger the disagreement.
 
-The three options, and why the middle one is forbidden. | Option | Verdict |
+The three options, and why the middle one is forbidden.
+
+| Option | Verdict |
 |---|---|
 | Fixed convention (alphabetical) | **Chosen.** Arbitrary but frozen, and therefore not a researcher degree of freedom. |
 | Test both directions, keep the better p-value | **Forbidden.** Doubles the number of tests and biases selection toward whichever direction happened to look better, a multiple-testing problem disguised as a modelling choice. |
