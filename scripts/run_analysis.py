@@ -39,7 +39,7 @@ flagged = bkr["broken_share"] > 0.5
 att = drawdown_attribution(bkr["net"], flagged)
 for k, v in att.items():
     print(f"  {k:32s} {v: .4f}")
-print("\n , same book Without the regime exit, flags used only as a label --")
+print("\n-- same book without the regime exit, flags used only as a label --")
 common = bk.index.intersection(bkr.index)
 att2 = drawdown_attribution(bk["net"].loc[common], flagged.loc[common])
 for k, v in att2.items():

@@ -137,7 +137,7 @@ Applied **after** the statistical test, **in-sample only**.
 - hl > 30. two independent arguments converge. *Economic*, the
   out-of-sample window is one year (~250 sessions), so a 60-day half-life allows
   only ~4 reversion cycles, too few round trips to say anything statistical, and
-  a long exposure to the relation breaking before it reverts. *Statistical* , 
+  a long exposure to the relation breaking before it reverts. *Statistical*:
   because of the bias above, a loose bound admits random walks: 18.4 % pass at
   hl_max = 60 against 2.7 % at hl_max = 30.
 
